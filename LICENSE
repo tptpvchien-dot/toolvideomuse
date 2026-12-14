@@ -1,0 +1,55 @@
+PROPRIETARY SOFTWARE LICENSE — ALL RIGHTS RESERVED
+GIẤY PHÉP PHẦN MỀM ĐỘC QUYỀN — BẢO LƯU MỌI QUYỀN
+
+Copyright (c) 2026 Muse Director Studio. All Rights Reserved.
+Bản quyền (c) 2026 thuộc về Chủ Sở Hữu Muse Director Studio. Bảo lưu mọi quyền.
+
+========================================================================
+1. QUYỀN SỞ HỮU TRÍ TUỆ (INTELLECTUAL PROPERTY OWNERSHIP)
+========================================================================
+Phần mềm "Muse Director Studio (Tool Video Muse)", bao gồm toàn bộ mã nguồn,
+mã đã đóng gói/mã hóa (runtime/muse.vault), giao diện người dùng, quy trình
+tự động hóa, kịch bản đạo diễn AI, cấu trúc dữ liệu và tài liệu đi kèm
+(gọi chung là "Phần mềm"), là tài sản trí tuệ độc quyền của Tác giả / Chủ
+sở hữu bản quyền. Phần mềm này KHÔNG phải phần mềm mã nguồn mở (Not Open Source).
+
+========================================================================
+2. PHẠM VI ĐƯỢC PHÉP SỬ DỤNG (LIMITED LICENSE GRANT)
+========================================================================
+Người dùng chỉ được cấp quyền cài đặt và vận hành Phần mềm cho mục đích sử
+dụng hợp pháp sau khi kích hoạt bằng Mã khóa 2FA hợp lệ do Tác giả cung cấp.
+Quyền sử dụng này không độc quyền, không thể chuyển nhượng và có thể bị thu
+hồi bất cứ lúc nào nếu vi phạm điều khoản.
+
+========================================================================
+3. CÁC HÀNH VI NGHIÊM CẤM (STRICT PROHIBITIONS)
+========================================================================
+Nghiêm cấm mọi cá nhân, tổ chức thực hiện bất kỳ hành vi nào sau đây nếu
+không có sự đồng ý bằng văn bản của Tác giả:
+  (a) Sao chép, phân phối lại, bán lại, cho thuê hoặc chia sẻ Phần mềm
+      hay mã kích hoạt 2FA cho bên thứ ba.
+  (b) Chỉnh sửa, dịch ngược (decompile), giải mã (decrypt), gỡ rối mã
+      (deobfuscate), bóc tách gói bảo mật (.vault) hoặc kỹ thuật đảo ngược
+      (reverse engineer) bất kỳ thành phần nào của Phần mềm.
+  (c) Vô hiệu hóa, can thiệp hoặc vượt qua cơ chế bảo mật 2FA, kiểm tra
+      toàn vẹn (anti-tamper) hoặc thông báo bản quyền.
+  (d) Sử dụng các công cụ lập trình AI (bao gồm nhưng không giới hạn:
+      Codex, Antigravity, Cursor, GitHub Copilot, Claude Code, ChatGPT...)
+      để phân tích, chỉnh sửa, trích xuất logic hoặc tạo ra công cụ tương tự
+      / sản phẩm phái sinh từ Phần mềm này.
+  (e) Xóa, thay đổi hoặc che giấu tệp LICENSE, thông tin tác giả và dấu bản
+      quyền trong Phần mềm.
+
+========================================================================
+4. BẢO VỆ KỸ THUẬT & CHẾ TÀI (TECHNICAL PROTECTION & ENFORCEMENT)
+========================================================================
+Phần mềm được tích hợp cơ chế mã hóa đa lớp và kiểm tra toàn vẹn mật mã
+(Cryptographic Integrity Binding). Mọi hành vi chỉnh sửa trái phép tệp bản
+quyền, cấu hình hoặc gói thực thi sẽ khiến Phần mềm tự động ngừng hoạt động.
+Mọi hành vi vi phạm bản quyền sẽ chịu trách nhiệm trước pháp luật theo Luật
+Sở hữu trí tuệ hiện hành và các điều ước quốc tế về quyền tác giả (DMCA /
+Berne Convention).
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM,
+DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THIS SOFTWARE.
