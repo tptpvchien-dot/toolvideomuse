@@ -20,6 +20,9 @@ if not exist "node_modules" (
   )
 )
 
+echo [Auto-Update] Kiem tra cap nhat tu GitHub...
+call node scripts/auto-update.js
+
 echo [2/2] Kiem tra trinh duyet Playwright Chromium...
 call node scripts/ensure-playwright.js
 

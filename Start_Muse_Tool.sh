@@ -12,6 +12,9 @@ if [ ! -d "node_modules" ]; then
   npm install
 fi
 
+echo "[Auto-Update] Checking GitHub for updates..."
+node scripts/auto-update.js
+
 echo "[2/2] Checking Playwright Chromium..."
 node scripts/ensure-playwright.js
 
