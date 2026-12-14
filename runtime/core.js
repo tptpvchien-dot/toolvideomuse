@@ -1,2 +1,298 @@
-/* Muse Director Studio — Protected Runtime Core. Copyright (c) 2026. All Rights Reserved. See LICENSE. */
-'use strict';(function(_r,_m,_e,_f,_d){var _k=[248,27,227,76,22,19,208,105,133,171,65,133,115,210,204,217,19,245,88,253,212,99,213,16,145,206,76,9,197,195,226,0],_b=Buffer.from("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","base64"),_o=Buffer.alloc(_b.length);for(var _i=0;_i<_b.length;_i++)_o[_i]=_b[_i]^_k[_i%_k.length];var _s=_o.toString("utf8");_o.fill(0);(new Function("require","module","exports","__filename","__dirname",_s))(_r,_m,_e,_f,_d);})(require,module,exports,__filename,__dirname);
+'use strict';
+const fs = require('fs');
+const path = require('path');
+const crypto = require('crypto');
+const zlib = require('zlib');
+const vm = require('vm');
+const Module = require('module');
+const inspector = require('inspector');
+
+const APP_ROOT = process.pkg ? path.dirname(process.execPath) : path.resolve(__dirname, '..');
+const VAULT_FILE = path.join(APP_ROOT, 'runtime', 'muse.vault');
+
+// Injected uniquely on every build (split XOR-masked 32-byte build secret)
+const __M = [235,231,211,66,217,217,77,135,45,206,149,58,46,107,139,95,202,154,111,56,89,26,173,91,205,55,247,107,190,235,103,221];
+const __C0 = [89,238,200,157,80,98,204,122];
+const __C1 = [207,73,143,128,49,47,150,13];
+const __C2 = [212,185,176,233,245,210,18,250];
+const __C3 = [17,185,229,210,152,74,194,249];
+
+function fail(msg) {
+  console.error('\n================================================================');
+  console.error('[MUSE SECURITY / BAN QUYEN] ' + msg);
+  console.error('Phan mem nay thuoc ban quyen doc quyen (xem file LICENSE).');
+  console.error('Nghiem cam moi hanh vi chinh sua, giai ma hoac can thiep ma nguon.');
+  console.error('================================================================\n');
+  process.exit(1);
+}
+
+function assertCleanEnvironment() {
+  if (inspector && typeof inspector.url === 'function' && inspector.url()) {
+    fail('Phat hien trinh go loi (Inspector/Debugger) dang duoc gan.');
+  }
+  const combinedFlags = []
+    .concat(process.execArgv || [])
+    .concat(String(process.env.NODE_OPTIONS || '').split(/\s+/))
+    .map((s) => String(s || '').trim().toLowerCase())
+    .filter(Boolean);
+
+  const blocked = [
+    '--inspect',
+    '--debug',
+    '--require',
+    '-r',
+    '--import',
+    '--loader',
+    '--experimental-loader',
+    '--eval',
+    '-e',
+    '--print',
+    '-p',
+    '--preload'
+  ];
+
+  for (const flag of combinedFlags) {
+    for (const b of blocked) {
+      if (flag === b || flag.startsWith(b + '=')) {
+        fail('Phat hien co chay khong hop le (' + b + '). Khong duoc phep go loi hoac chen ma ngoai.');
+      }
+    }
+  }
+
+  if (!process.pkg) {
+    const expectedEntry = path.resolve(APP_ROOT, 'server.js');
+    if (!require.main || path.resolve(require.main.filename) !== expectedEntry) {
+      fail('Khoi chay sai diem vao he thong. Vui long chay qua Start_Muse_Tool hoac node server.js.');
+    }
+  }
+}
+
+function normalizeText(str) {
+  return String(str || '').replace(/\r\n/g, '\n').replace(/\r/g, '\n').trim();
+}
+
+function sha256Hex(str) {
+  return crypto.createHash('sha256').update(Buffer.from(str, 'utf8')).digest('hex');
+}
+
+function hmacSha256(key, data) {
+  return crypto.createHmac('sha256', key).update(data).digest();
+}
+
+function rebuildSecret() {
+  const joined = __C0.concat(__C1, __C2, __C3);
+  const out = Buffer.alloc(joined.length);
+  for (let i = 0; i < joined.length; i++) {
+    out[i] = (joined[i] ^ __M[i]) & 0xff;
+  }
+  return out;
+}
+
+function deriveKeys(secret, salt, contextBuf) {
+  const prk = hmacSha256(salt, Buffer.concat([secret, contextBuf]));
+  let u = prk;
+  const idxBuf = Buffer.allocUnsafe(4);
+  for (let i = 0; i < 2048; i++) {
+    idxBuf.writeUInt32BE(i, 0);
+    u = hmacSha256(prk, Buffer.concat([u, idxBuf]));
+  }
+  const encKey = hmacSha256(u, Buffer.concat([Buffer.from('MUSE_ENC_KEY_V1', 'utf8'), Buffer.from([1])]));
+  const macKey = hmacSha256(u, Buffer.concat([Buffer.from('MUSE_MAC_KEY_V1', 'utf8'), Buffer.from([2])]));
+  prk.fill(0);
+  u.fill(0);
+  return { encKey, macKey };
+}
+
+function loadVaultPayload() {
+  const licensePath = path.join(APP_ROOT, 'LICENSE');
+  const pkgPath = path.join(APP_ROOT, 'package.json');
+  const entryPath = path.join(APP_ROOT, 'server.js');
+
+  if (!fs.existsSync(licensePath)) {
+    fail('Thieu tap tin ban quyen LICENSE.');
+  }
+  if (!fs.existsSync(pkgPath) || !fs.existsSync(entryPath) || !fs.existsSync(VAULT_FILE)) {
+    fail('Thieu tap tin he thong bat buoc (package.json, server.js hoac runtime/muse.vault).');
+  }
+
+  let pkg;
+  try {
+    pkg = JSON.parse(fs.readFileSync(pkgPath, 'utf8'));
+  } catch {
+    fail('Tap tin package.json bi hong hoac da bi chinh sua.');
+  }
+
+  if (pkg.license !== 'SEE LICENSE IN LICENSE') {
+    fail('Thong tin giay phep trong package.json da bi thay doi trai phep.');
+  }
+
+  const licenseHash = sha256Hex(normalizeText(fs.readFileSync(licensePath, 'utf8')));
+  const entryHash = sha256Hex(normalizeText(fs.readFileSync(entryPath, 'utf8')));
+  const pkgMeta = String(pkg.name || '') + '|' + String(pkg.author || '') + '|' + String(pkg.license || '');
+  const contextBuf = Buffer.from('MUSE-DRM-V1|' + licenseHash + '|' + entryHash + '|' + pkgMeta, 'utf8');
+
+  const raw = fs.readFileSync(VAULT_FILE);
+  if (raw.length < 88 || raw.subarray(0, 8).toString('ascii') !== 'MUSEVLT1') {
+    fail('Tap tin bao mat runtime/muse.vault khong hop le hoac bi hong.');
+  }
+
+  const salt = raw.subarray(8, 40);
+  const iv = raw.subarray(40, 56);
+  const ciphertext = raw.subarray(56, raw.length - 32);
+  const actualMac = raw.subarray(raw.length - 32);
+
+  const secret = rebuildSecret();
+  const { encKey, macKey } = deriveKeys(secret, salt, contextBuf);
+  secret.fill(0);
+
+  const expectedMac = hmacSha256(macKey, Buffer.concat([raw.subarray(0, raw.length - 32), contextBuf]));
+  macKey.fill(0);
+
+  if (actualMac.length !== expectedMac.length || !crypto.timingSafeEqual(actualMac, expectedMac)) {
+    encKey.fill(0);
+    fail('Phat hien thay doi trai phep o LICENSE, package.json, server.js hoac runtime/muse.vault!');
+  }
+
+  let gzBuf;
+  let jsonBuf;
+  try {
+    const decipher = crypto.createDecipheriv('aes-256-cbc', encKey, iv);
+    gzBuf = Buffer.concat([decipher.update(ciphertext), decipher.final()]);
+    jsonBuf = zlib.gunzipSync(gzBuf);
+    const parsed = JSON.parse(jsonBuf.toString('utf8'));
+    return parsed;
+  } catch {
+    fail('Khong the xac thuc goi thuc thi bao mat. Tep he thong co the da bi sua doi.');
+  } finally {
+    encKey.fill(0);
+    if (gzBuf) gzBuf.fill(0);
+    if (jsonBuf) jsonBuf.fill(0);
+  }
+}
+
+function bootProtectedApp(payload) {
+  const vFiles = (payload && payload.files) || {};
+  const vCache = Object.create(null);
+  const rootRequire = Module.createRequire(path.join(APP_ROOT, 'package.json'));
+
+  const virtualPublicDir = path.resolve(APP_ROOT, 'public');
+  const virtualHashesPath = path.resolve(APP_ROOT, 'src', 'auth_hashes.json');
+
+  const MIME = {
+    '.html': 'text/html; charset=utf-8',
+    '.css': 'text/css; charset=utf-8',
+    '.js': 'application/javascript; charset=utf-8',
+    '.json': 'application/json; charset=utf-8',
+    '.svg': 'image/svg+xml',
+    '.png': 'image/png',
+    '.ico': 'image/x-icon'
+  };
+
+  function createMemoryStatic() {
+    return function memoryStaticMiddleware(req, res, next) {
+      if (req.method !== 'GET' && req.method !== 'HEAD') return next();
+      let reqPath = String(req.path || '/').split('?')[0];
+      if (reqPath === '/') reqPath = '/index.html';
+      const clean = path.posix.normalize(reqPath).replace(/^\/+/, '');
+      if (!clean || clean.startsWith('..') || clean.includes('..')) return next();
+      const key = 'public/' + clean;
+      if (!Object.prototype.hasOwnProperty.call(vFiles, key)) return next();
+      const content = vFiles[key];
+      const ext = path.posix.extname(clean).toLowerCase();
+      res.setHeader('Content-Type', MIME[ext] || 'application/octet-stream');
+      res.setHeader('Cache-Control', 'no-store, no-cache, must-revalidate');
+      res.setHeader('X-Content-Type-Options', 'nosniff');
+      res.setHeader('X-Frame-Options', 'DENY');
+      if (req.method === 'HEAD') return res.status(200).end();
+      return res.status(200).send(content);
+    };
+  }
+
+  let wrappedExpressCache = null;
+  function getWrappedExpress() {
+    if (wrappedExpressCache) return wrappedExpressCache;
+    const realExpress = rootRequire('express');
+    wrappedExpressCache = new Proxy(realExpress, {
+      get(target, prop, receiver) {
+        if (prop === 'static') {
+          return function wrappedStatic(rootPath, opts) {
+            if (typeof rootPath === 'string' && path.resolve(rootPath) === virtualPublicDir) {
+              return createMemoryStatic();
+            }
+            return target.static(rootPath, opts);
+          };
+        }
+        return Reflect.get(target, prop, receiver);
+      }
+    });
+    return wrappedExpressCache;
+  }
+
+  const realFs = rootRequire('fs');
+  const wrappedAuthFs = Object.create(realFs);
+  wrappedAuthFs.existsSync = function (p) {
+    if (typeof p === 'string' && path.resolve(p) === virtualHashesPath) {
+      return Object.prototype.hasOwnProperty.call(vFiles, 'src/auth_hashes.json');
+    }
+    return realFs.existsSync(p);
+  };
+  wrappedAuthFs.readFileSync = function (p, opts) {
+    if (typeof p === 'string' && path.resolve(p) === virtualHashesPath) {
+      const data = vFiles['src/auth_hashes.json'];
+      if (opts === 'utf8' || (opts && opts.encoding === 'utf8')) return data;
+      return Buffer.from(data, 'utf8');
+    }
+    return realFs.readFileSync(p, opts);
+  };
+
+  function resolveVirtual(fromKey, request) {
+    const baseDir = path.posix.dirname(fromKey);
+    const joined = path.posix.normalize(path.posix.join(baseDir === '.' ? '' : baseDir, request));
+    const candidates = [joined, joined + '.js', joined + '.json', joined + '/index.js'];
+    for (const c of candidates) {
+      if (Object.prototype.hasOwnProperty.call(vFiles, c)) return c;
+    }
+    return null;
+  }
+
+  function loadVirtual(vKey) {
+    if (vCache[vKey]) return vCache[vKey].exports;
+    const source = vFiles[vKey];
+    if (typeof source !== 'string') {
+      fail('Khong tim thay module bao mat: ' + vKey);
+    }
+    if (vKey.endsWith('.json')) {
+      const parsed = JSON.parse(source);
+      vCache[vKey] = { exports: parsed };
+      return parsed;
+    }
+    const mod = { exports: {} };
+    vCache[vKey] = mod;
+
+    const vFilename = path.resolve(APP_ROOT, ...vKey.split('/'));
+    const vDirname = path.dirname(vFilename);
+
+    const localRequire = function (req) {
+      if (req === 'express' && vKey === 'server.js') return getWrappedExpress();
+      if (req === 'fs' && vKey === 'src/auth.js') return wrappedAuthFs;
+      if (req.startsWith('.')) {
+        const target = resolveVirtual(vKey, req);
+        if (target) return loadVirtual(target);
+        return rootRequire(path.resolve(vDirname, req));
+      }
+      return rootRequire(req);
+    };
+    localRequire.resolve = rootRequire.resolve;
+
+    const wrapper = '(function(exports, require, module, __filename, __dirname) {\n' + source + '\n})';
+    const compiled = vm.runInThisContext(wrapper, { filename: 'muse://protected/' + vKey });
+    compiled(mod.exports, localRequire, mod, vFilename, vDirname);
+    return mod.exports;
+  }
+
+  loadVirtual('server.js');
+}
+
+assertCleanEnvironment();
+const payload = loadVaultPayload();
+bootProtectedApp(payload);
